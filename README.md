@@ -5,7 +5,7 @@ Problem: LLM limits and prices change frequently. Hard-coding them into codebase
 ## Installation
 
 ```bash
-pip install model-catalog
+pip install "git+https://github.com/Trysac/u104-model-catalog"
 ```
 
 ## Usage
